@@ -16,9 +16,8 @@
 ✔️ *Liberdade na escolha do bem* (após contemplação)  
 ✔️ *Pode oferecer lances para ser contemplado antes!*  
 
-*Aproveite condições especiais para novas adesões!*  
-📞 *Fale conosco:* (XX) XXXX-XXXX  
-📲 *WhatsApp:* (XX) 9XXXX-XXXX  
+*Aproveite condições especiais para novas adesões!*    
+📲 *WhatsApp:* (65) 98150-0917  
 📍 *Visite nossa loja ou solicite uma proposta online!*  
 
 *Garanta seu futuro com um consórcio seguro e acessível!* 
